@@ -1,0 +1,1773 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_5303ec4476091738f0440555d0130d34 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_5303ec4476091738f0440555d0130d34" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_5303ec4476091738f0440555d0130d34 = L.map(
+                "map_5303ec4476091738f0440555d0130d34",
+                {
+                    center: [31.601040075617508, -94.75728531669631],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 16,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_0e56d4c6d8a604caa80fb1303121d4ed = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_0e56d4c6d8a604caa80fb1303121d4ed.addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var marker_84b7f04d2b1450b504847685e7e3756f = L.marker(
+                [31.60730816152249, -94.79520541365297],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_595b6f897f6952988d8aa4ab7678dd69 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5f9359a325042bb5f11eb2f4905957ec = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_f5c25040b04dc4804e99e4b808be65e0 = $(`<div id="html_f5c25040b04dc4804e99e4b808be65e0" style="width: 100.0%; height: 100.0%;"><b>Boring ID:</b> B-01<br><br><table style='font-size:12px; border-collapse:collapse;'><tr style='background:#f0f0f0;'><th>Depth (m)</th><th>Soil Type</th><th>SPT N</th><th>Moisture %</th><th>Blows</th></tr><tr><td>0.0-1.0</td><td>SILTY SAND (SM)</td><td>17</td><td>4.8</td><td>3-9-8</td></tr><tr><td>1.0-20.0</td><td>SILTY SAND (SM)</td><td>9</td><td>6.3</td><td>4-5-4</td></tr><tr><td>1.0-20.0</td><td>SILTY SAND (SM)</td><td>5</td><td>13.5</td><td>1-2-3</td></tr><tr><td>1.0-20.0</td><td>SILTY SAND (SM)</td><td>9</td><td>21.2</td><td>2-4-5</td></tr><tr><td>1.0-20.0</td><td>SILTY SAND (SM)</td><td>3</td><td>8.6</td><td>1-1-2</td></tr><tr><td>1.0-20.0</td><td>SILTY SAND (SM)</td><td>4</td><td>19.5</td><td>2-2-2</td></tr></table></div>`)[0];
+                popup_5f9359a325042bb5f11eb2f4905957ec.setContent(html_f5c25040b04dc4804e99e4b808be65e0);
+            
+        
+
+        marker_84b7f04d2b1450b504847685e7e3756f.bindPopup(popup_5f9359a325042bb5f11eb2f4905957ec)
+        ;
+
+        
+    
+    
+                marker_84b7f04d2b1450b504847685e7e3756f.setIcon(icon_595b6f897f6952988d8aa4ab7678dd69);
+            
+    
+            var marker_5941982e40419fb65f6458f53469cd94 = L.marker(
+                [31.60194910020228, -94.78928783493579],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_6ddb82ab5059280a7550f75100753380 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_11083ed57a03e65d2994b0e794ae18f7 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_ae63eadabd4cecf0f0dfba536ee856ec = $(`<div id="html_ae63eadabd4cecf0f0dfba536ee856ec" style="width: 100.0%; height: 100.0%;"><b>Boring ID:</b> B-02<br><br><table style='font-size:12px; border-collapse:collapse;'><tr style='background:#f0f0f0;'><th>Depth (m)</th><th>Soil Type</th><th>SPT N</th><th>Moisture %</th><th>Blows</th></tr><tr><td>0.0-1.0</td><td>SILTY SAND (SM)</td><td>7</td><td>-</td><td>2-2-5</td></tr><tr><td>1.0-20.0</td><td>SILTY SAND (SM)</td><td>2</td><td>-</td><td>1-1-1</td></tr><tr><td>1.0-20.0</td><td>SILTY SAND (SM)</td><td>2</td><td>-</td><td>0-1-1</td></tr><tr><td>1.0-20.0</td><td>SILTY SAND (SM)</td><td>4</td><td>-</td><td>1-2-2</td></tr><tr><td>1.0-20.0</td><td>SILTY SAND (SM)</td><td>5</td><td>-</td><td>2-2-3</td></tr><tr><td>1.0-20.0</td><td>SILTY SAND (SM)</td><td>5</td><td>-</td><td>4-2-3</td></tr><tr><td>1.0-20.0</td><td>SILTY SAND (SM)</td><td>19</td><td>-</td><td>3-7-12</td></tr></table></div>`)[0];
+                popup_11083ed57a03e65d2994b0e794ae18f7.setContent(html_ae63eadabd4cecf0f0dfba536ee856ec);
+            
+        
+
+        marker_5941982e40419fb65f6458f53469cd94.bindPopup(popup_11083ed57a03e65d2994b0e794ae18f7)
+        ;
+
+        
+    
+    
+                marker_5941982e40419fb65f6458f53469cd94.setIcon(icon_6ddb82ab5059280a7550f75100753380);
+            
+    
+            var marker_774ac516a9153d8195dd546d78377793 = L.marker(
+                [31.60693173207185, -94.7844070043734],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_eaabfb70ee5fce38a2a6c2c595a1d712 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d0e834af6b5939f41e4b0f64c1be63b8 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_e1d6b19264912220419f556602b22ca9 = $(`<div id="html_e1d6b19264912220419f556602b22ca9" style="width: 100.0%; height: 100.0%;"><b>Boring ID:</b> B-03<br><br><table style='font-size:12px; border-collapse:collapse;'><tr style='background:#f0f0f0;'><th>Depth (m)</th><th>Soil Type</th><th>SPT N</th><th>Moisture %</th><th>Blows</th></tr><tr><td>0.0-1.0</td><td>CLAYEY SAND (SC)</td><td>13</td><td>4.5</td><td>6-6-7</td></tr><tr><td>1.0-6.0</td><td>CLAYEY SAND (SC)</td><td>5</td><td>12.3</td><td>2-2-3</td></tr><tr><td>1.0-6.0</td><td>CLAYEY SAND (SC)</td><td>11</td><td>17.4</td><td>4-5-6</td></tr><tr><td>6.0-20.0</td><td>SILTY SAND (SM)</td><td>4</td><td>12.4</td><td>2-3-1</td></tr><tr><td>6.0-20.0</td><td>SILTY SAND (SM)</td><td>4</td><td>10.3</td><td>2-2-2</td></tr><tr><td>6.0-20.0</td><td>SILTY SAND (SM)</td><td>3</td><td>10.4</td><td>2-1-2</td></tr><tr><td>6.0-20.0</td><td>SILTY SAND (SM)</td><td>4</td><td>9.7</td><td>1-2-2</td></tr></table></div>`)[0];
+                popup_d0e834af6b5939f41e4b0f64c1be63b8.setContent(html_e1d6b19264912220419f556602b22ca9);
+            
+        
+
+        marker_774ac516a9153d8195dd546d78377793.bindPopup(popup_d0e834af6b5939f41e4b0f64c1be63b8)
+        ;
+
+        
+    
+    
+                marker_774ac516a9153d8195dd546d78377793.setIcon(icon_eaabfb70ee5fce38a2a6c2c595a1d712);
+            
+    
+            var marker_0cb21501f0fa8e66a5af2adebc05ea85 = L.marker(
+                [31.60364285536775, -94.7828777304562],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_909e41bcb8c7e1dc6667d56ffec1c2b9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_924a63ac0b1c78691f22890e0f76b58f = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_58c6ad34b97dc9c3a24b4b3bf76fb5f9 = $(`<div id="html_58c6ad34b97dc9c3a24b4b3bf76fb5f9" style="width: 100.0%; height: 100.0%;"><b>Boring ID:</b> B-04<br><br><table style='font-size:12px; border-collapse:collapse;'><tr style='background:#f0f0f0;'><th>Depth (m)</th><th>Soil Type</th><th>SPT N</th><th>Moisture %</th><th>Blows</th></tr><tr><td>0.0-1.0</td><td>CLAYEY SAND (SC)</td><td>8</td><td>5.9</td><td>2-4-4</td></tr><tr><td>1.0-20.0</td><td>CLAYEY SAND (SC)</td><td>15</td><td>4.7</td><td>2-7-8</td></tr><tr><td>1.0-20.0</td><td>CLAYEY SAND (SC)</td><td>5</td><td>8.1</td><td>2-2-3</td></tr><tr><td>1.0-20.0</td><td>CLAYEY SAND (SC)</td><td>10</td><td>11.8</td><td>2-4-6</td></tr><tr><td>1.0-20.0</td><td>CLAYEY SAND (SC)</td><td>14</td><td>11.7</td><td>3-5-9</td></tr><tr><td>1.0-20.0</td><td>CLAYEY SAND (SC)</td><td>27</td><td>-</td><td>7-13-14</td></tr><tr><td>1.0-20.0</td><td>CLAYEY SAND (SC)</td><td>35</td><td>-</td><td>6-16-19</td></tr></table></div>`)[0];
+                popup_924a63ac0b1c78691f22890e0f76b58f.setContent(html_58c6ad34b97dc9c3a24b4b3bf76fb5f9);
+            
+        
+
+        marker_0cb21501f0fa8e66a5af2adebc05ea85.bindPopup(popup_924a63ac0b1c78691f22890e0f76b58f)
+        ;
+
+        
+    
+    
+                marker_0cb21501f0fa8e66a5af2adebc05ea85.setIcon(icon_909e41bcb8c7e1dc6667d56ffec1c2b9);
+            
+    
+            var marker_2e307d42298b332ef79e08cee63e573e = L.marker(
+                [31.5951872515236, -94.78068251657703],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_2b1cc5483265db1a56b9eeda3ee9736f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_eae0d9e73b18710a7284892f3b0e92d6 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_02ca76342c575ae250a6c315f5e41ba4 = $(`<div id="html_02ca76342c575ae250a6c315f5e41ba4" style="width: 100.0%; height: 100.0%;"><b>Boring ID:</b> B-05<br><br><table style='font-size:12px; border-collapse:collapse;'><tr style='background:#f0f0f0;'><th>Depth (m)</th><th>Soil Type</th><th>SPT N</th><th>Moisture %</th><th>Blows</th></tr><tr><td>0.0-1.0</td><td>CLAYEY SAND (SC)</td><td>8</td><td>8.8</td><td>1-1-7</td></tr><tr><td>1.0-6.0</td><td>CLAYEY SAND (SC)</td><td>19</td><td>7.4</td><td>5-9-10</td></tr><tr><td>1.0-6.0</td><td>CLAYEY SAND (SC)</td><td>30</td><td>7.5</td><td>10-13-17</td></tr><tr><td>6.0-20.0</td><td>SILTY CLAYEY SAND (S</td><td>33</td><td>15.1</td><td>17-14-19</td></tr><tr><td>6.0-20.0</td><td>SILTY CLAYEY SAND (S</td><td>29</td><td>11.0</td><td>8-13-16</td></tr><tr><td>6.0-20.0</td><td>SILTY CLAYEY SAND (S</td><td>28</td><td>12.3</td><td>9-13-15</td></tr><tr><td>6.0-20.0</td><td>SILTY CLAYEY SAND (S</td><td>34</td><td>13.3</td><td>8-16-18</td></tr></table></div>`)[0];
+                popup_eae0d9e73b18710a7284892f3b0e92d6.setContent(html_02ca76342c575ae250a6c315f5e41ba4);
+            
+        
+
+        marker_2e307d42298b332ef79e08cee63e573e.bindPopup(popup_eae0d9e73b18710a7284892f3b0e92d6)
+        ;
+
+        
+    
+    
+                marker_2e307d42298b332ef79e08cee63e573e.setIcon(icon_2b1cc5483265db1a56b9eeda3ee9736f);
+            
+    
+            var marker_cc6898e924c1e4b03ce6bcf131ff62cc = L.marker(
+                [31.58769504815715, -94.77919796198873],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_70fd557df59e3906320a1658bb970cd6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d3371b12f04610e75dece10e1167c2d1 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_cdf429793e03f14049e9ae41e3302761 = $(`<div id="html_cdf429793e03f14049e9ae41e3302761" style="width: 100.0%; height: 100.0%;"><b>Boring ID:</b> B-06<br><br><table style='font-size:12px; border-collapse:collapse;'><tr style='background:#f0f0f0;'><th>Depth (m)</th><th>Soil Type</th><th>SPT N</th><th>Moisture %</th><th>Blows</th></tr><tr><td>0.0-0.5</td><td>CLAYEY SAND (SC)</td><td>13</td><td>7.5</td><td>5-8-5</td></tr><tr><td>0.5-20.0</td><td>CLAYEY SAND (SC)</td><td>12</td><td>10.0</td><td>2-4-8</td></tr><tr><td>0.5-20.0</td><td>CLAYEY SAND (SC)</td><td>39</td><td>11.0</td><td>7-18-21</td></tr><tr><td>0.5-20.0</td><td>CLAYEY SAND (SC)</td><td>34</td><td>13.6</td><td>7-14-20</td></tr><tr><td>0.5-20.0</td><td>CLAYEY SAND (SC)</td><td>37</td><td>-</td><td>9-15-22</td></tr><tr><td>0.5-20.0</td><td>CLAYEY SAND (SC)</td><td>12</td><td>-</td><td>3-6-6</td></tr><tr><td>0.5-20.0</td><td>CLAYEY SAND (SC)</td><td>10</td><td>-</td><td>3-4-6</td></tr></table></div>`)[0];
+                popup_d3371b12f04610e75dece10e1167c2d1.setContent(html_cdf429793e03f14049e9ae41e3302761);
+            
+        
+
+        marker_cc6898e924c1e4b03ce6bcf131ff62cc.bindPopup(popup_d3371b12f04610e75dece10e1167c2d1)
+        ;
+
+        
+    
+    
+                marker_cc6898e924c1e4b03ce6bcf131ff62cc.setIcon(icon_70fd557df59e3906320a1658bb970cd6);
+            
+    
+            var marker_69ebddbaa3b49abc4dbce72258c8ced1 = L.marker(
+                [31.59692359317162, -94.7731778471645],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_2e209c1a0ca6f470008d08a8d2c2d9c4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b8dbe92e96bbe14bb8a08c9ccd90171d = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_27e14d371d4b7446613016e0efef41d8 = $(`<div id="html_27e14d371d4b7446613016e0efef41d8" style="width: 100.0%; height: 100.0%;"><b>Boring ID:</b> B-07<br><br><table style='font-size:12px; border-collapse:collapse;'><tr style='background:#f0f0f0;'><th>Depth (m)</th><th>Soil Type</th><th>SPT N</th><th>Moisture %</th><th>Blows</th></tr><tr><td>0.0-0.7</td><td>CLAYEY SAND (SC)</td><td>9</td><td>2.2</td><td>2-3-6</td></tr><tr><td>0.7-20.0</td><td>CLAYEY SAND (SC)</td><td>2</td><td>3.7</td><td>2-1-1</td></tr><tr><td>0.7-20.0</td><td>CLAYEY SAND (SC)</td><td>1</td><td>4.0</td><td>1-0-1</td></tr><tr><td>0.7-20.0</td><td>CLAYEY SAND (SC)</td><td>2</td><td>5.1</td><td>2-1-1</td></tr><tr><td>0.7-20.0</td><td>CLAYEY SAND (SC)</td><td>1</td><td>8.0</td><td>1-1-0</td></tr><tr><td>0.7-20.0</td><td>CLAYEY SAND (SC)</td><td>19</td><td>-</td><td>7-9-10</td></tr><tr><td>0.7-20.0</td><td>CLAYEY SAND (SC)</td><td>34</td><td>-</td><td>7-16-18</td></tr></table></div>`)[0];
+                popup_b8dbe92e96bbe14bb8a08c9ccd90171d.setContent(html_27e14d371d4b7446613016e0efef41d8);
+            
+        
+
+        marker_69ebddbaa3b49abc4dbce72258c8ced1.bindPopup(popup_b8dbe92e96bbe14bb8a08c9ccd90171d)
+        ;
+
+        
+    
+    
+                marker_69ebddbaa3b49abc4dbce72258c8ced1.setIcon(icon_2e209c1a0ca6f470008d08a8d2c2d9c4);
+            
+    
+            var marker_642471557e4b9b9d0227aa6d6c1384a3 = L.marker(
+                [31.59815369488495, -94.76760932813713],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_d35ce6a5e1e150d2b2efe0efdbe9241f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e291d5882289f7c72e8418eff2aa7d95 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_acd9b1f71ffe3884e99cb37faadb2578 = $(`<div id="html_acd9b1f71ffe3884e99cb37faadb2578" style="width: 100.0%; height: 100.0%;"><b>Boring ID:</b> B-08<br><br><table style='font-size:12px; border-collapse:collapse;'><tr style='background:#f0f0f0;'><th>Depth (m)</th><th>Soil Type</th><th>SPT N</th><th>Moisture %</th><th>Blows</th></tr><tr><td>0.0-0.2</td><td>SANDY FAT CLAY (CH)</td><td>3</td><td>9.9</td><td>2-1-2</td></tr><tr><td>0.2-13.5</td><td>SANDY FAT CLAY (CH)</td><td>6</td><td>17.4</td><td>2-2-4</td></tr><tr><td>0.2-13.5</td><td>SANDY FAT CLAY (CH)</td><td>12</td><td>18.5</td><td>3-4-8</td></tr><tr><td>0.2-13.5</td><td>SANDY FAT CLAY (CH)</td><td>12</td><td>39.5</td><td>2-4-8</td></tr><tr><td>0.2-13.5</td><td>SANDY FAT CLAY (CH)</td><td>24</td><td>40.1</td><td>5-10-14</td></tr><tr><td>13.5-20.0</td><td>ELASTIC SILT (MH)</td><td>26</td><td>49.5</td><td>6-13-13</td></tr><tr><td>13.5-20.0</td><td>ELASTIC SILT (MH)</td><td>28</td><td>44.2</td><td>8-13-15</td></tr></table></div>`)[0];
+                popup_e291d5882289f7c72e8418eff2aa7d95.setContent(html_acd9b1f71ffe3884e99cb37faadb2578);
+            
+        
+
+        marker_642471557e4b9b9d0227aa6d6c1384a3.bindPopup(popup_e291d5882289f7c72e8418eff2aa7d95)
+        ;
+
+        
+    
+    
+                marker_642471557e4b9b9d0227aa6d6c1384a3.setIcon(icon_d35ce6a5e1e150d2b2efe0efdbe9241f);
+            
+    
+            var marker_90cc037ab83399b84a58ff07652f81dc = L.marker(
+                [31.59096599613966, -94.76392180957306],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_3b180672c5122784a03c6acc53c2c2e0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9513866158b6b8d5f2bd287b9c80407f = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_e151074c128cce1842cb494b918f41ed = $(`<div id="html_e151074c128cce1842cb494b918f41ed" style="width: 100.0%; height: 100.0%;"><b>Boring ID:</b> B-09<br><br><table style='font-size:12px; border-collapse:collapse;'><tr style='background:#f0f0f0;'><th>Depth (m)</th><th>Soil Type</th><th>SPT N</th><th>Moisture %</th><th>Blows</th></tr><tr><td>0.0-0.5</td><td>SANDY FAT CLAY (CH)</td><td>6</td><td>12.2</td><td>1-3-3</td></tr><tr><td>1.5-13.5</td><td>SANDY FAT CLAY (CH)</td><td>10</td><td>30.4</td><td>3-5-5</td></tr><tr><td>1.5-13.5</td><td>SANDY FAT CLAY (CH)</td><td>11</td><td>38.6</td><td>2-4-7</td></tr><tr><td>1.5-13.5</td><td>SANDY FAT CLAY (CH)</td><td>18</td><td>29.3</td><td>4-7-11</td></tr><tr><td>1.5-13.5</td><td>SANDY FAT CLAY (CH)</td><td>9</td><td>35.3</td><td>4-4-5</td></tr><tr><td>13.5-20.0</td><td>ELASTIC SILT (MH)</td><td>24</td><td>-</td><td>5-10-14</td></tr><tr><td>13.5-20.0</td><td>ELASTIC SILT (MH)</td><td>36</td><td>-</td><td>4-17-19</td></tr></table></div>`)[0];
+                popup_9513866158b6b8d5f2bd287b9c80407f.setContent(html_e151074c128cce1842cb494b918f41ed);
+            
+        
+
+        marker_90cc037ab83399b84a58ff07652f81dc.bindPopup(popup_9513866158b6b8d5f2bd287b9c80407f)
+        ;
+
+        
+    
+    
+                marker_90cc037ab83399b84a58ff07652f81dc.setIcon(icon_3b180672c5122784a03c6acc53c2c2e0);
+            
+    
+            var marker_9cbfeb1db767afa9f1366da4226df968 = L.marker(
+                [31.58675424831366, -94.76933874418211],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_5e52c28c311bd93c657d7852719616ef = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c3a2f3fdfcd1f285e7ab47a17eff7215 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_b9a7a7817a00f69e589ec843c6471349 = $(`<div id="html_b9a7a7817a00f69e589ec843c6471349" style="width: 100.0%; height: 100.0%;"><b>Boring ID:</b> B-10<br><br><table style='font-size:12px; border-collapse:collapse;'><tr style='background:#f0f0f0;'><th>Depth (m)</th><th>Soil Type</th><th>SPT N</th><th>Moisture %</th><th>Blows</th></tr><tr><td>0.0-0.5</td><td>SANDY FAT CLAY (CH)</td><td>15</td><td>29.2</td><td>5-7-8</td></tr><tr><td>0.5-6.0</td><td>SANDY FAT CLAY (CH)</td><td>12</td><td>25.3</td><td>3-6-6</td></tr><tr><td>0.5-6.0</td><td>SANDY FAT CLAY (CH)</td><td>8</td><td>30.5</td><td>2-3-5</td></tr><tr><td>6.0-13.5</td><td>CLAYEY SAND (SC)</td><td>12</td><td>22.3</td><td>4-6-6</td></tr><tr><td>6.0-13.5</td><td>CLAYEY SAND (SC)</td><td>19</td><td>23.2</td><td>4-6-13</td></tr><tr><td>13.5-20.0</td><td>ELASTIC SILT (MH)</td><td>49</td><td>-</td><td>9-21-28</td></tr><tr><td>13.5-20.0</td><td>ELASTIC SILT (MH)</td><td>39</td><td>-</td><td>8-14-25</td></tr></table></div>`)[0];
+                popup_c3a2f3fdfcd1f285e7ab47a17eff7215.setContent(html_b9a7a7817a00f69e589ec843c6471349);
+            
+        
+
+        marker_9cbfeb1db767afa9f1366da4226df968.bindPopup(popup_c3a2f3fdfcd1f285e7ab47a17eff7215)
+        ;
+
+        
+    
+    
+                marker_9cbfeb1db767afa9f1366da4226df968.setIcon(icon_5e52c28c311bd93c657d7852719616ef);
+            
+    
+            var marker_0863b406479ea5e6a7219fb36f83a99a = L.marker(
+                [31.58869971771364, -94.75610059575271],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_09ca85883e9047179d6b3e4dff0f1687 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1dc1480b4dc528b5ba618b041a062a3b = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_ebe008fc1e2b4812184fd128740fd4d4 = $(`<div id="html_ebe008fc1e2b4812184fd128740fd4d4" style="width: 100.0%; height: 100.0%;"><b>Boring ID:</b> B-11<br><br><table style='font-size:12px; border-collapse:collapse;'><tr style='background:#f0f0f0;'><th>Depth (m)</th><th>Soil Type</th><th>SPT N</th><th>Moisture %</th><th>Blows</th></tr><tr><td>0.0-0.6</td><td>CLAYEY SAND (SC)</td><td>4</td><td>8.5</td><td>2-2-2</td></tr><tr><td>0.6-13.5</td><td>CLAYEY SAND (SC)</td><td>6</td><td>12.7</td><td>1-2-4</td></tr><tr><td>0.6-13.5</td><td>CLAYEY SAND (SC)</td><td>10</td><td>19.6</td><td>2-5-5</td></tr><tr><td>0.6-13.5</td><td>CLAYEY SAND (SC)</td><td>6</td><td>17.5</td><td>1-3-3</td></tr><tr><td>0.6-13.5</td><td>CLAYEY SAND (SC)</td><td>8</td><td>-</td><td>2-4-4</td></tr><tr><td>13.5-20.0</td><td>ELASTIC SILT (MH)</td><td>4</td><td>-</td><td>2-1-3</td></tr><tr><td>13.5-20.0</td><td>ELASTIC SILT (MH)</td><td>14</td><td>-</td><td>2-5-9</td></tr></table></div>`)[0];
+                popup_1dc1480b4dc528b5ba618b041a062a3b.setContent(html_ebe008fc1e2b4812184fd128740fd4d4);
+            
+        
+
+        marker_0863b406479ea5e6a7219fb36f83a99a.bindPopup(popup_1dc1480b4dc528b5ba618b041a062a3b)
+        ;
+
+        
+    
+    
+                marker_0863b406479ea5e6a7219fb36f83a99a.setIcon(icon_09ca85883e9047179d6b3e4dff0f1687);
+            
+    
+            var marker_ebfdee88894a2c60da516a958714ebc0 = L.marker(
+                [31.59723082152483, -94.75254583042809],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_e282c16e506259f4d5911d6ea92f17fb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a41733020452c8e788eef7bbde2803ba = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_2aaf06f08a881133d5d7147fdd22bcb9 = $(`<div id="html_2aaf06f08a881133d5d7147fdd22bcb9" style="width: 100.0%; height: 100.0%;"><b>Boring ID:</b> B-12<br><br><table style='font-size:12px; border-collapse:collapse;'><tr style='background:#f0f0f0;'><th>Depth (m)</th><th>Soil Type</th><th>SPT N</th><th>Moisture %</th><th>Blows</th></tr><tr><td>0.0-0.5</td><td>CLAYEY SAND (SC)</td><td>14</td><td>-</td><td>1-5-9</td></tr><tr><td>0.5-8.5</td><td>CLAYEY SAND (SC)</td><td>9</td><td>-</td><td>5-4-5</td></tr><tr><td>0.5-8.5</td><td>CLAYEY SAND (SC)</td><td>12</td><td>-</td><td>3-6-6</td></tr><tr><td>0.5-8.5</td><td>CLAYEY SAND (SC)</td><td>10</td><td>-</td><td>5-4-6</td></tr><tr><td>8.5-20.0</td><td>ELASTIC SILT (MH)</td><td>12</td><td>-</td><td>3-5-7</td></tr><tr><td>8.5-20.0</td><td>ELASTIC SILT (MH)</td><td>7</td><td>-</td><td>3-4-3</td></tr><tr><td>8.5-20.0</td><td>ELASTIC SILT (MH)</td><td>9</td><td>-</td><td>2-4-5</td></tr></table></div>`)[0];
+                popup_a41733020452c8e788eef7bbde2803ba.setContent(html_2aaf06f08a881133d5d7147fdd22bcb9);
+            
+        
+
+        marker_ebfdee88894a2c60da516a958714ebc0.bindPopup(popup_a41733020452c8e788eef7bbde2803ba)
+        ;
+
+        
+    
+    
+                marker_ebfdee88894a2c60da516a958714ebc0.setIcon(icon_e282c16e506259f4d5911d6ea92f17fb);
+            
+    
+            var marker_27ac835aa2b4f52dbee740b50d390f67 = L.marker(
+                [31.6048544246929, -94.75413138646138],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_b3548df85857f35b5f23415c819fde21 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7abebb2b68460aca166c1721ac0ff2d9 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_472eef4b642eace4ce02a1d129bdfbca = $(`<div id="html_472eef4b642eace4ce02a1d129bdfbca" style="width: 100.0%; height: 100.0%;"><b>Boring ID:</b> B-13<br><br><table style='font-size:12px; border-collapse:collapse;'><tr style='background:#f0f0f0;'><th>Depth (m)</th><th>Soil Type</th><th>SPT N</th><th>Moisture %</th><th>Blows</th></tr><tr><td>0.0-0.5</td><td>CLAYEY SAND (SC)</td><td>4</td><td>4.9</td><td>1-2-2</td></tr><tr><td>0.5-20.0</td><td>CLAYEY SAND (SC)</td><td>4</td><td>3.5</td><td>1-1-3</td></tr><tr><td>0.5-20.0</td><td>CLAYEY SAND (SC)</td><td>5</td><td>4.5</td><td>1-2-3</td></tr><tr><td>0.5-20.0</td><td>CLAYEY SAND (SC)</td><td>8</td><td>6.3</td><td>2-3-5</td></tr><tr><td>0.5-20.0</td><td>CLAYEY SAND (SC)</td><td>14</td><td>12.5</td><td>6-6-8</td></tr><tr><td>0.5-20.0</td><td>CLAYEY SAND (SC)</td><td>31</td><td>13.1</td><td>8-14-17</td></tr><tr><td>0.5-20.0</td><td>CLAYEY SAND (SC)</td><td>43</td><td>10.9</td><td>7-20-23</td></tr></table></div>`)[0];
+                popup_7abebb2b68460aca166c1721ac0ff2d9.setContent(html_472eef4b642eace4ce02a1d129bdfbca);
+            
+        
+
+        marker_27ac835aa2b4f52dbee740b50d390f67.bindPopup(popup_7abebb2b68460aca166c1721ac0ff2d9)
+        ;
+
+        
+    
+    
+                marker_27ac835aa2b4f52dbee740b50d390f67.setIcon(icon_b3548df85857f35b5f23415c819fde21);
+            
+    
+            var marker_743b41cb5ab5ca93498e378a276ab99c = L.marker(
+                [31.60840140208619, -94.75013300355283],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_969781112ed160bf0a3df22c06eca462 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_04465f74f03f0989164d7eecb4aa8daf = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_051af28c58274b3e5e606ac0307e189f = $(`<div id="html_051af28c58274b3e5e606ac0307e189f" style="width: 100.0%; height: 100.0%;"><b>Boring ID:</b> B-14<br><br><table style='font-size:12px; border-collapse:collapse;'><tr style='background:#f0f0f0;'><th>Depth (m)</th><th>Soil Type</th><th>SPT N</th><th>Moisture %</th><th>Blows</th></tr><tr><td>0.0-0.6</td><td>CLAYEY SAND (SC)</td><td>1</td><td>5.4</td><td>1-0-1</td></tr><tr><td>0.6-20.0</td><td>CLAYEY SAND (SC)</td><td>1</td><td>1.7</td><td>1-0-1</td></tr><tr><td>0.6-20.0</td><td>CLAYEY SAND (SC)</td><td>2</td><td>2.7</td><td>1-1-1</td></tr><tr><td>0.6-20.0</td><td>CLAYEY SAND (SC)</td><td>3</td><td>5.4</td><td>2-1-2</td></tr><tr><td>0.6-20.0</td><td>CLAYEY SAND (SC)</td><td>6</td><td>5.8</td><td>2-2-4</td></tr><tr><td>0.6-20.0</td><td>CLAYEY SAND (SC)</td><td>11</td><td>-</td><td>5-4-7</td></tr><tr><td>0.6-20.0</td><td>CLAYEY SAND (SC)</td><td>5</td><td>-</td><td>2-2-3</td></tr></table></div>`)[0];
+                popup_04465f74f03f0989164d7eecb4aa8daf.setContent(html_051af28c58274b3e5e606ac0307e189f);
+            
+        
+
+        marker_743b41cb5ab5ca93498e378a276ab99c.bindPopup(popup_04465f74f03f0989164d7eecb4aa8daf)
+        ;
+
+        
+    
+    
+                marker_743b41cb5ab5ca93498e378a276ab99c.setIcon(icon_969781112ed160bf0a3df22c06eca462);
+            
+    
+            var marker_7306333df6371a933d3b06580ce6e9f1 = L.marker(
+                [31.60731909195349, -94.74294246426494],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_411165cbaf73ee56cc7c98170739950b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_73231611c8217c8913463b8851b97ae5 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_e6c91f07142c75f22f5dd9fcb3327b83 = $(`<div id="html_e6c91f07142c75f22f5dd9fcb3327b83" style="width: 100.0%; height: 100.0%;"><b>Boring ID:</b> B-15<br><br><table style='font-size:12px; border-collapse:collapse;'><tr style='background:#f0f0f0;'><th>Depth (m)</th><th>Soil Type</th><th>SPT N</th><th>Moisture %</th><th>Blows</th></tr><tr><td>0.0-0.4</td><td>SILTY SAND (SM)</td><td>16</td><td>6.5</td><td>5-8-8</td></tr><tr><td>0.4-20.0</td><td>SILTY SAND (SM)</td><td>11</td><td>11.8</td><td>5-5-6</td></tr><tr><td>0.4-20.0</td><td>SILTY SAND (SM)</td><td>13</td><td>9.8</td><td>4-6-7</td></tr><tr><td>0.4-20.0</td><td>SILTY SAND (SM)</td><td>6</td><td>7.1</td><td>3-3-3</td></tr><tr><td>0.4-20.0</td><td>SILTY SAND (SM)</td><td>11</td><td>6.5</td><td>4-5-6</td></tr><tr><td>0.4-20.0</td><td>SILTY SAND (SM)</td><td>21</td><td>-</td><td>8-10-11</td></tr><tr><td>0.4-20.0</td><td>SILTY SAND (SM)</td><td>24</td><td>-</td><td>7-10-14</td></tr></table></div>`)[0];
+                popup_73231611c8217c8913463b8851b97ae5.setContent(html_e6c91f07142c75f22f5dd9fcb3327b83);
+            
+        
+
+        marker_7306333df6371a933d3b06580ce6e9f1.bindPopup(popup_73231611c8217c8913463b8851b97ae5)
+        ;
+
+        
+    
+    
+                marker_7306333df6371a933d3b06580ce6e9f1.setIcon(icon_411165cbaf73ee56cc7c98170739950b);
+            
+    
+            var marker_3aea054ecb5b92fc27a0122c9f132cef = L.marker(
+                [31.60078237914398, -94.7425971983014],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_5e10af2ce7e63752df1030da60f1a759 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ebcd64a1c51a82fe8f243c44a425a54a = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_8cda5f4088c190c87380c70c0a6f85a8 = $(`<div id="html_8cda5f4088c190c87380c70c0a6f85a8" style="width: 100.0%; height: 100.0%;"><b>Boring ID:</b> B-16<br><br><table style='font-size:12px; border-collapse:collapse;'><tr style='background:#f0f0f0;'><th>Depth (m)</th><th>Soil Type</th><th>SPT N</th><th>Moisture %</th><th>Blows</th></tr><tr><td>0.0-0.3</td><td>SILTY SAND (SM)</td><td>4</td><td>3.2</td><td>2-2-2</td></tr><tr><td>0.3-20.0</td><td>SILTY SAND (SM)</td><td>13</td><td>12.5</td><td>3-5-8</td></tr><tr><td>0.3-20.0</td><td>SILTY SAND (SM)</td><td>19</td><td>11.6</td><td>7-10-9</td></tr><tr><td>0.3-20.0</td><td>SILTY SAND (SM)</td><td>16</td><td>9.1</td><td>4-8-8</td></tr><tr><td>0.3-20.0</td><td>SILTY SAND (SM)</td><td>22</td><td>9.4</td><td>6-11-11</td></tr><tr><td>0.3-20.0</td><td>SILTY SAND (SM)</td><td>23</td><td>9.8</td><td>4-11-12</td></tr><tr><td>0.3-20.0</td><td>SILTY SAND (SM)</td><td>41</td><td>10.8</td><td>7-13-28</td></tr></table></div>`)[0];
+                popup_ebcd64a1c51a82fe8f243c44a425a54a.setContent(html_8cda5f4088c190c87380c70c0a6f85a8);
+            
+        
+
+        marker_3aea054ecb5b92fc27a0122c9f132cef.bindPopup(popup_ebcd64a1c51a82fe8f243c44a425a54a)
+        ;
+
+        
+    
+    
+                marker_3aea054ecb5b92fc27a0122c9f132cef.setIcon(icon_5e10af2ce7e63752df1030da60f1a759);
+            
+    
+            var marker_3bd0c5feb15df1583a7930f88ef0ed08 = L.marker(
+                [31.6041897214567, -94.74433508430786],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_253478232d7a597494c4282b0aeadb0c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4a5a8618bd3d08d850ed01301356486a = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_3cfd0f9ce326be0fe0d9a65d26bb93cb = $(`<div id="html_3cfd0f9ce326be0fe0d9a65d26bb93cb" style="width: 100.0%; height: 100.0%;"><b>Boring ID:</b> B-17<br><br><table style='font-size:12px; border-collapse:collapse;'><tr style='background:#f0f0f0;'><th>Depth (m)</th><th>Soil Type</th><th>SPT N</th><th>Moisture %</th><th>Blows</th></tr><tr><td>0.0-0.6</td><td>SILTY SAND (SM)</td><td>7</td><td>6.2</td><td>2-4-3</td></tr><tr><td>0.6-50.0</td><td>SILTY SAND (SM)</td><td>2</td><td>6.8</td><td>2-1-1</td></tr><tr><td>0.6-50.0</td><td>SILTY SAND (SM)</td><td>4</td><td>5.4</td><td>1-2-2</td></tr><tr><td>0.6-50.0</td><td>SILTY SAND (SM)</td><td>24</td><td>10.0</td><td>5-12-12</td></tr><tr><td>0.6-50.0</td><td>SILTY SAND (SM)</td><td>21</td><td>11.4</td><td>7-9-12</td></tr><tr><td>0.6-50.0</td><td>SILTY SAND (SM)</td><td>19</td><td>13.7</td><td>6-9-10</td></tr><tr><td>0.6-50.0</td><td>SILTY SAND (SM)</td><td>27</td><td>14.1</td><td>7-13-14</td></tr><tr><td>0.6-50.0</td><td>SILTY SAND (SM)</td><td>30</td><td>6.9</td><td>4-10-20</td></tr><tr><td>0.6-50.0</td><td>SILTY SAND (SM)</td><td>66</td><td>5.4</td><td>6-25-41</td></tr><tr><td>0.6-50.0</td><td>SILTY SAND (SM)</td><td>31</td><td>7.0</td><td>7-14-17</td></tr><tr><td>0.6-50.0</td><td>SILTY SAND (SM)</td><td>25</td><td>8.3</td><td>8-10-15</td></tr><tr><td>0.6-50.0</td><td>SILTY SAND (SM)</td><td>35</td><td>15.5</td><td>5-10-25</td></tr><tr><td>0.6-50.0</td><td>SILTY SAND (SM)</td><td>100</td><td>18.4</td><td>9</td></tr></table></div>`)[0];
+                popup_4a5a8618bd3d08d850ed01301356486a.setContent(html_3cfd0f9ce326be0fe0d9a65d26bb93cb);
+            
+        
+
+        marker_3bd0c5feb15df1583a7930f88ef0ed08.bindPopup(popup_4a5a8618bd3d08d850ed01301356486a)
+        ;
+
+        
+    
+    
+                marker_3bd0c5feb15df1583a7930f88ef0ed08.setIcon(icon_253478232d7a597494c4282b0aeadb0c);
+            
+    
+            var marker_b2a61a06c6a2ff79f4c60751cd3621ba = L.marker(
+                [31.60418017159669, -94.74358041962198],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_ab16b99295f4ac47da15a57933074115 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e67d00ad40a68de2c251c25ddae1eb74 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_87e5002fcb074907463306f1c224e2a3 = $(`<div id="html_87e5002fcb074907463306f1c224e2a3" style="width: 100.0%; height: 100.0%;"><b>Boring ID:</b> B-18<br><br><table style='font-size:12px; border-collapse:collapse;'><tr style='background:#f0f0f0;'><th>Depth (m)</th><th>Soil Type</th><th>SPT N</th><th>Moisture %</th><th>Blows</th></tr><tr><td>0.0-0.6</td><td>SILTY CLAYEY SAND (S</td><td>1</td><td>5.6</td><td>1-0-1</td></tr><tr><td>0.6-50.0</td><td>SILTY CLAYEY SAND (S</td><td>4</td><td>4.7</td><td>1-2-2</td></tr><tr><td>0.6-50.0</td><td>SILTY CLAYEY SAND (S</td><td>8</td><td>5.0</td><td>2-4-4</td></tr><tr><td>0.6-50.0</td><td>SILTY CLAYEY SAND (S</td><td>11</td><td>11.8</td><td>6-6-5</td></tr><tr><td>0.6-50.0</td><td>SILTY CLAYEY SAND (S</td><td>20</td><td>15.7</td><td>2-9-11</td></tr><tr><td>0.6-50.0</td><td>SILTY CLAYEY SAND (S</td><td>30</td><td>15.3</td><td>7-14-16</td></tr><tr><td>0.6-50.0</td><td>SILTY CLAYEY SAND (S</td><td>31</td><td>13.9</td><td>5-13-18</td></tr><tr><td>0.6-50.0</td><td>SILTY CLAYEY SAND (S</td><td>15</td><td>14.8</td><td>3-5-10</td></tr><tr><td>0.6-50.0</td><td>SILTY CLAYEY SAND (S</td><td>22</td><td>-</td><td>5-9-13</td></tr><tr><td>0.6-50.0</td><td>SILTY CLAYEY SAND (S</td><td>41</td><td>-</td><td>8-19-22</td></tr><tr><td>0.6-50.0</td><td>SILTY CLAYEY SAND (S</td><td>49</td><td>-</td><td>9-18-31</td></tr><tr><td>0.6-50.0</td><td>SILTY CLAYEY SAND (S</td><td>21</td><td>-</td><td>4-8-13</td></tr><tr><td>0.6-50.0</td><td>SILTY CLAYEY SAND (S</td><td>36</td><td>-</td><td>6-14-22</td></tr></table></div>`)[0];
+                popup_e67d00ad40a68de2c251c25ddae1eb74.setContent(html_87e5002fcb074907463306f1c224e2a3);
+            
+        
+
+        marker_b2a61a06c6a2ff79f4c60751cd3621ba.bindPopup(popup_e67d00ad40a68de2c251c25ddae1eb74)
+        ;
+
+        
+    
+    
+                marker_b2a61a06c6a2ff79f4c60751cd3621ba.setIcon(icon_ab16b99295f4ac47da15a57933074115);
+            
+    
+            var marker_e5a02d3fcce5d0b9dbf0a08b21f4c97a = L.marker(
+                [31.60419591629185, -94.74289079430832],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_7f6d64edd8793ef5e57e98bb7bf02f5b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_072e997e587ca5d44d2eab694e73b4e3 = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_fd8375e98d3a7a5ec3400ff6899fe363 = $(`<div id="html_fd8375e98d3a7a5ec3400ff6899fe363" style="width: 100.0%; height: 100.0%;"><b>Boring ID:</b> B-19<br><br><table style='font-size:12px; border-collapse:collapse;'><tr style='background:#f0f0f0;'><th>Depth (m)</th><th>Soil Type</th><th>SPT N</th><th>Moisture %</th><th>Blows</th></tr><tr><td>0.0-0.5</td><td>CLAYEY SAND (SC)</td><td>3</td><td>2.5</td><td>1-1-2</td></tr><tr><td>0.5-50.0</td><td>CLAYEY SAND (SC)</td><td>11</td><td>13.7</td><td>2-4-7</td></tr><tr><td>0.5-50.0</td><td>CLAYEY SAND (SC)</td><td>14</td><td>13.0</td><td>3-6-8</td></tr><tr><td>0.5-50.0</td><td>CLAYEY SAND (SC)</td><td>21</td><td>13.5</td><td>4-9-12</td></tr><tr><td>0.5-50.0</td><td>CLAYEY SAND (SC)</td><td>25</td><td>15.6</td><td>6-12-13</td></tr><tr><td>0.5-50.0</td><td>CLAYEY SAND (SC)</td><td>26</td><td>12.1</td><td>4-11-15</td></tr><tr><td>0.5-50.0</td><td>CLAYEY SAND (SC)</td><td>32</td><td>11.2</td><td>6-16-16</td></tr><tr><td>0.5-50.0</td><td>CLAYEY SAND (SC)</td><td>42</td><td>10.4</td><td>10-19-23</td></tr><tr><td>0.5-50.0</td><td>CLAYEY SAND (SC)</td><td>44</td><td>-</td><td>8-18-26</td></tr><tr><td>0.5-50.0</td><td>CLAYEY SAND (SC)</td><td>47</td><td>-</td><td>5-20-27</td></tr><tr><td>0.5-50.0</td><td>CLAYEY SAND (SC)</td><td>41</td><td>-</td><td>8-17-24</td></tr><tr><td>0.5-50.0</td><td>CLAYEY SAND (SC)</td><td>43</td><td>-</td><td>8-17-26</td></tr><tr><td>0.5-50.0</td><td>CLAYEY SAND (SC)</td><td>38</td><td>-</td><td>7-15-23</td></tr></table></div>`)[0];
+                popup_072e997e587ca5d44d2eab694e73b4e3.setContent(html_fd8375e98d3a7a5ec3400ff6899fe363);
+            
+        
+
+        marker_e5a02d3fcce5d0b9dbf0a08b21f4c97a.bindPopup(popup_072e997e587ca5d44d2eab694e73b4e3)
+        ;
+
+        
+    
+    
+                marker_e5a02d3fcce5d0b9dbf0a08b21f4c97a.setIcon(icon_7f6d64edd8793ef5e57e98bb7bf02f5b);
+            
+    
+            var marker_d1a3f98478082abe51715e6a51eca14b = L.marker(
+                [31.60384111863605, -94.74215898159488],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_77ab4ce4d927a73a9e07c4e4f7ec07ff = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8c13b65ea101b6c6b3777559b922d15c = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_b9ca502f2a234f1a64238d0b6f0a3559 = $(`<div id="html_b9ca502f2a234f1a64238d0b6f0a3559" style="width: 100.0%; height: 100.0%;"><b>Boring ID:</b> B-20<br><br><table style='font-size:12px; border-collapse:collapse;'><tr style='background:#f0f0f0;'><th>Depth (m)</th><th>Soil Type</th><th>SPT N</th><th>Moisture %</th><th>Blows</th></tr><tr><td>0.0-0.6</td><td>CLAYEY SAND (SC)</td><td>6</td><td>5.7</td><td>3-3-3</td></tr><tr><td>0.6-50.0</td><td>CLAYEY SAND (SC)</td><td>9</td><td>9.4</td><td>4-4-5</td></tr><tr><td>0.6-50.0</td><td>CLAYEY SAND (SC)</td><td>8</td><td>8.3</td><td>5-4-4</td></tr><tr><td>0.6-50.0</td><td>CLAYEY SAND (SC)</td><td>42</td><td>15.0</td><td>21-17-25</td></tr><tr><td>0.6-50.0</td><td>CLAYEY SAND (SC)</td><td>41</td><td>11.2</td><td>9-19-22</td></tr><tr><td>0.6-50.0</td><td>CLAYEY SAND (SC)</td><td>38</td><td>-</td><td>11-15-23</td></tr><tr><td>0.6-50.0</td><td>CLAYEY SAND (SC)</td><td>23</td><td>-</td><td>6-12-11</td></tr><tr><td>0.6-50.0</td><td>CLAYEY SAND (SC)</td><td>21</td><td>-</td><td>8-10-11</td></tr><tr><td>0.6-50.0</td><td>CLAYEY SAND (SC)</td><td>22</td><td>-</td><td>7-9-13</td></tr><tr><td>0.6-50.0</td><td>CLAYEY SAND (SC)</td><td>20</td><td>-</td><td>2-8-12</td></tr><tr><td>0.6-50.0</td><td>CLAYEY SAND (SC)</td><td>30</td><td>-</td><td>9-15-15</td></tr><tr><td>0.6-50.0</td><td>CLAYEY SAND (SC)</td><td>24</td><td>-</td><td>3-7-17</td></tr><tr><td>0.6-50.0</td><td>CLAYEY SAND (SC)</td><td>46</td><td>-</td><td>10-19-27</td></tr></table></div>`)[0];
+                popup_8c13b65ea101b6c6b3777559b922d15c.setContent(html_b9ca502f2a234f1a64238d0b6f0a3559);
+            
+        
+
+        marker_d1a3f98478082abe51715e6a51eca14b.bindPopup(popup_8c13b65ea101b6c6b3777559b922d15c)
+        ;
+
+        
+    
+    
+                marker_d1a3f98478082abe51715e6a51eca14b.setIcon(icon_77ab4ce4d927a73a9e07c4e4f7ec07ff);
+            
+    
+            var marker_2b0513f7e881ba199787cec47fc1f57f = L.marker(
+                [31.60429943295263, -94.74211578580211],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_3ac0d694d70e9982c71ce72a996f34f5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_58e3331541753c14ccfce126504cc65a = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_2c64956513c22021c082c4f71eba4061 = $(`<div id="html_2c64956513c22021c082c4f71eba4061" style="width: 100.0%; height: 100.0%;"><b>Boring ID:</b> B-21<br><br><table style='font-size:12px; border-collapse:collapse;'><tr style='background:#f0f0f0;'><th>Depth (m)</th><th>Soil Type</th><th>SPT N</th><th>Moisture %</th><th>Blows</th></tr><tr><td>0.0-1.0</td><td>SILTY CLAYEY SAND (S</td><td>5</td><td>6.2</td><td>2-2-3</td></tr><tr><td>1.0-50.0</td><td>SILTY CLAYEY SAND (S</td><td>16</td><td>10.2</td><td>6-8-8</td></tr><tr><td>1.0-50.0</td><td>SILTY CLAYEY SAND (S</td><td>24</td><td>9.0</td><td>9-11-13</td></tr><tr><td>1.0-50.0</td><td>SILTY CLAYEY SAND (S</td><td>25</td><td>11.3</td><td>7-10-15</td></tr><tr><td>1.0-50.0</td><td>SILTY CLAYEY SAND (S</td><td>32</td><td>9.6</td><td>9-14-18</td></tr><tr><td>1.0-50.0</td><td>SILTY CLAYEY SAND (S</td><td>28</td><td>12.0</td><td>13-12-16</td></tr><tr><td>1.0-50.0</td><td>SILTY CLAYEY SAND (S</td><td>35</td><td>9.7</td><td>11-15-20</td></tr><tr><td>1.0-50.0</td><td>SILTY CLAYEY SAND (S</td><td>31</td><td>-</td><td>10-14-17</td></tr><tr><td>1.0-50.0</td><td>SILTY CLAYEY SAND (S</td><td>29</td><td>-</td><td>8-14-15</td></tr><tr><td>1.0-50.0</td><td>SILTY CLAYEY SAND (S</td><td>30</td><td>-</td><td>9-13-17</td></tr><tr><td>1.0-50.0</td><td>SILTY CLAYEY SAND (S</td><td>30</td><td>-</td><td>7-15-15</td></tr><tr><td>1.0-50.0</td><td>SILTY CLAYEY SAND (S</td><td>38</td><td>-</td><td>10-18-20</td></tr><tr><td>1.0-50.0</td><td>SILTY CLAYEY SAND (S</td><td>60</td><td>-</td><td>11-22-38</td></tr></table></div>`)[0];
+                popup_58e3331541753c14ccfce126504cc65a.setContent(html_2c64956513c22021c082c4f71eba4061);
+            
+        
+
+        marker_2b0513f7e881ba199787cec47fc1f57f.bindPopup(popup_58e3331541753c14ccfce126504cc65a)
+        ;
+
+        
+    
+    
+                marker_2b0513f7e881ba199787cec47fc1f57f.setIcon(icon_3ac0d694d70e9982c71ce72a996f34f5);
+            
+    
+            var marker_2761514e63552405efd7a89780bcabd6 = L.marker(
+                [31.60423870244497, -94.74130613287691],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_d7bb3c7cdd6f6b9ece4351041b93e722 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b3e364711f0fbe3b959b9139920f443b = L.popup({
+  "maxWidth": 400,
+});
+
+        
+            
+                var html_8d5317d3182df86cfafec6b4a3feb416 = $(`<div id="html_8d5317d3182df86cfafec6b4a3feb416" style="width: 100.0%; height: 100.0%;"><b>Boring ID:</b> B-22<br><br><table style='font-size:12px; border-collapse:collapse;'><tr style='background:#f0f0f0;'><th>Depth (m)</th><th>Soil Type</th><th>SPT N</th><th>Moisture %</th><th>Blows</th></tr><tr><td>0.0-0.5</td><td>SILTY CLAYEY SAND (S</td><td>9</td><td>10.9</td><td>3-4-5</td></tr><tr><td>0.5-50.0</td><td>SILTY CLAYEY SAND (S</td><td>10</td><td>9.4</td><td>3-5-5</td></tr><tr><td>0.5-50.0</td><td>SILTY CLAYEY SAND (S</td><td>20</td><td>10.9</td><td>5-9-11</td></tr><tr><td>0.5-50.0</td><td>SILTY CLAYEY SAND (S</td><td>20</td><td>12.3</td><td>5-9-11</td></tr><tr><td>0.5-50.0</td><td>SILTY CLAYEY SAND (S</td><td>22</td><td>12.9</td><td>7-10-12</td></tr><tr><td>0.5-50.0</td><td>SILTY CLAYEY SAND (S</td><td>20</td><td>12.1</td><td>5-9-11</td></tr><tr><td>0.5-50.0</td><td>SILTY CLAYEY SAND (S</td><td>24</td><td>12.6</td><td>9-12-12</td></tr><tr><td>0.5-50.0</td><td>SILTY CLAYEY SAND (S</td><td>25</td><td>12.2</td><td>8-12-13</td></tr><tr><td>0.5-50.0</td><td>SILTY CLAYEY SAND (S</td><td>27</td><td>10.2</td><td>7-12-15</td></tr><tr><td>0.5-50.0</td><td>SILTY CLAYEY SAND (S</td><td>43</td><td>7.4</td><td>6-16-27</td></tr><tr><td>0.5-50.0</td><td>SILTY CLAYEY SAND (S</td><td>30</td><td>8.1</td><td>6-12-18</td></tr><tr><td>0.5-50.0</td><td>SILTY CLAYEY SAND (S</td><td>55</td><td>7.2</td><td>11-21-34</td></tr><tr><td>0.5-50.0</td><td>SILTY CLAYEY SAND (S</td><td>37</td><td>7.6</td><td>12-17-20</td></tr></table></div>`)[0];
+                popup_b3e364711f0fbe3b959b9139920f443b.setContent(html_8d5317d3182df86cfafec6b4a3feb416);
+            
+        
+
+        marker_2761514e63552405efd7a89780bcabd6.bindPopup(popup_b3e364711f0fbe3b959b9139920f443b)
+        ;
+
+        
+    
+    
+                marker_2761514e63552405efd7a89780bcabd6.setIcon(icon_d7bb3c7cdd6f6b9ece4351041b93e722);
+            
+    
+            var marker_7d4cfe044b27f84eb0d629d1b751cdce = L.marker(
+                [31.60704031048207, -94.79509418736497],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_dcc538198810a67dda1ee153f3804e5a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cog",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8d7949a3dad81b0b7d16de6e88321d5c = L.popup({
+  "maxWidth": 450,
+});
+
+        
+            
+                var html_a0660d786feba8e6f8b34cb32d3647be = $(`<div id="html_a0660d786feba8e6f8b34cb32d3647be" style="width: 100.0%; height: 100.0%;">         <b>PLT Location:</b> PLT-01<br>         <b>Coordinates:</b> 31.607040, -94.795094<br><br>         <b>PLT Test Results:</b><br>                      <b>PLT-01A:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>9,010 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>1.00 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>20,908 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.05 in</td></tr>             </table>                          <b>PLT-01B:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>12,860 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.64 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>20,390 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.07 in</td></tr>             </table>             </div>`)[0];
+                popup_8d7949a3dad81b0b7d16de6e88321d5c.setContent(html_a0660d786feba8e6f8b34cb32d3647be);
+            
+        
+
+        marker_7d4cfe044b27f84eb0d629d1b751cdce.bindPopup(popup_8d7949a3dad81b0b7d16de6e88321d5c)
+        ;
+
+        
+    
+    
+                marker_7d4cfe044b27f84eb0d629d1b751cdce.setIcon(icon_dcc538198810a67dda1ee153f3804e5a);
+            
+    
+            var marker_74680d05dc82bd855e5f9497e8c4d75a = L.marker(
+                [31.60172831722427, -94.78958147737923],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_6c6837ade42902aeccbe50b0e656ca2d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cog",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_43addb36aa595d1e5cf6b6b1398f666b = L.popup({
+  "maxWidth": 450,
+});
+
+        
+            
+                var html_1106566f2fb0bdd805b77e6af8324a95 = $(`<div id="html_1106566f2fb0bdd805b77e6af8324a95" style="width: 100.0%; height: 100.0%;">         <b>PLT Location:</b> PLT-02<br>         <b>Coordinates:</b> 31.601728, -94.789581<br><br>         <b>PLT Test Results:</b><br>                      <b>PLT-02A:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>3,000 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>1.73 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>16,600 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.75 in</td></tr>             </table>                          <b>PLT-02B:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>5,890 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.79 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>22,080 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.43 in</td></tr>             </table>             </div>`)[0];
+                popup_43addb36aa595d1e5cf6b6b1398f666b.setContent(html_1106566f2fb0bdd805b77e6af8324a95);
+            
+        
+
+        marker_74680d05dc82bd855e5f9497e8c4d75a.bindPopup(popup_43addb36aa595d1e5cf6b6b1398f666b)
+        ;
+
+        
+    
+    
+                marker_74680d05dc82bd855e5f9497e8c4d75a.setIcon(icon_6c6837ade42902aeccbe50b0e656ca2d);
+            
+    
+            var marker_e1d523675de4b028e549efc72303ece8 = L.marker(
+                [31.60723656218804, -94.78469419919344],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_8b4d7462a8ce0fbaf41aa8734fa9a68e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cog",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4e19180324582c861d91eecbdae76c88 = L.popup({
+  "maxWidth": 450,
+});
+
+        
+            
+                var html_2582506b714408ad5cbc4452d22a065e = $(`<div id="html_2582506b714408ad5cbc4452d22a065e" style="width: 100.0%; height: 100.0%;">         <b>PLT Location:</b> PLT-03<br>         <b>Coordinates:</b> 31.607237, -94.784694<br><br>         <b>PLT Test Results:</b><br>                      <b>PLT-03A:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>12,130 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.28 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>20,088 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.05 in</td></tr>             </table>                          <b>PLT-03B:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>12,610 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.44 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>20,506 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.26 in</td></tr>             </table>             </div>`)[0];
+                popup_4e19180324582c861d91eecbdae76c88.setContent(html_2582506b714408ad5cbc4452d22a065e);
+            
+        
+
+        marker_e1d523675de4b028e549efc72303ece8.bindPopup(popup_4e19180324582c861d91eecbdae76c88)
+        ;
+
+        
+    
+    
+                marker_e1d523675de4b028e549efc72303ece8.setIcon(icon_8b4d7462a8ce0fbaf41aa8734fa9a68e);
+            
+    
+            var marker_f720d1c8ce65f602ac9f006d0bee2300 = L.marker(
+                [31.60365455206964, -94.78328094566227],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_0eadc1fe7c59055aec09b7b199cd0b79 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cog",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_428fa5b696fa50ffd0993502ae7a7750 = L.popup({
+  "maxWidth": 450,
+});
+
+        
+            
+                var html_b71f72856f7be386935327b9bc14cc6b = $(`<div id="html_b71f72856f7be386935327b9bc14cc6b" style="width: 100.0%; height: 100.0%;">         <b>PLT Location:</b> PLT-04<br>         <b>Coordinates:</b> 31.603655, -94.783281<br><br>         <b>PLT Test Results:</b><br>                      <b>PLT-04A:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>13,590 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.06 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>20,537 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.02 in</td></tr>             </table>                          <b>PLT-04B:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>11,850 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>1.41 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>20,373 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.15 in</td></tr>             </table>             </div>`)[0];
+                popup_428fa5b696fa50ffd0993502ae7a7750.setContent(html_b71f72856f7be386935327b9bc14cc6b);
+            
+        
+
+        marker_f720d1c8ce65f602ac9f006d0bee2300.bindPopup(popup_428fa5b696fa50ffd0993502ae7a7750)
+        ;
+
+        
+    
+    
+                marker_f720d1c8ce65f602ac9f006d0bee2300.setIcon(icon_0eadc1fe7c59055aec09b7b199cd0b79);
+            
+    
+            var marker_6a341dd1d2e8add9d432ff736a4e3fcd = L.marker(
+                [31.59859257189344, -94.78038595159767],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_a03d04a5a77330ff9afd74149023a767 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cog",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9644a6916c4ab2c04cee343382c2a793 = L.popup({
+  "maxWidth": 450,
+});
+
+        
+            
+                var html_1b03b5cb1ed0c55bf0bfaab960befa07 = $(`<div id="html_1b03b5cb1ed0c55bf0bfaab960befa07" style="width: 100.0%; height: 100.0%;">         <b>PLT Location:</b> PLT-05<br>         <b>Coordinates:</b> 31.598593, -94.780386<br><br>         <b>PLT Test Results:</b><br>                      <b>PLT-05A:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>3,000 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>1.25 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>8,333 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>1.00 in</td></tr>             </table>                          <b>PLT-05B:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>7,680 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>1.00 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>21,625 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>1.00 in</td></tr>             </table>             </div>`)[0];
+                popup_9644a6916c4ab2c04cee343382c2a793.setContent(html_1b03b5cb1ed0c55bf0bfaab960befa07);
+            
+        
+
+        marker_6a341dd1d2e8add9d432ff736a4e3fcd.bindPopup(popup_9644a6916c4ab2c04cee343382c2a793)
+        ;
+
+        
+    
+    
+                marker_6a341dd1d2e8add9d432ff736a4e3fcd.setIcon(icon_a03d04a5a77330ff9afd74149023a767);
+            
+    
+            var marker_6466336489177313cbd1279955c0131b = L.marker(
+                [31.59488133910239, -94.7804323197542],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_2c0589005c436e87b08533be0cd7f6fd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cog",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_be96a3d2dbba29f654885b86271dabea = L.popup({
+  "maxWidth": 450,
+});
+
+        
+            
+                var html_594cacdffef5771b34372edf4bbb93aa = $(`<div id="html_594cacdffef5771b34372edf4bbb93aa" style="width: 100.0%; height: 100.0%;">         <b>PLT Location:</b> PLT-06<br>         <b>Coordinates:</b> 31.594881, -94.780432<br><br>         <b>PLT Test Results:</b><br>                      <b>PLT-06A:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>10,060 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>1.00 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>22,470 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.67 in</td></tr>             </table>                          <b>PLT-06B:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>11,500 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.11 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>22,174 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.03 in</td></tr>             </table>             </div>`)[0];
+                popup_be96a3d2dbba29f654885b86271dabea.setContent(html_594cacdffef5771b34372edf4bbb93aa);
+            
+        
+
+        marker_6466336489177313cbd1279955c0131b.bindPopup(popup_be96a3d2dbba29f654885b86271dabea)
+        ;
+
+        
+    
+    
+                marker_6466336489177313cbd1279955c0131b.setIcon(icon_2c0589005c436e87b08533be0cd7f6fd);
+            
+    
+            var marker_33d995932918287db8c6531207720e48 = L.marker(
+                [31.59149245306161, -94.78059415700014],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_df5294f6703d226845e3fa9fe272dc84 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cog",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1d505b2e52f3515d6ac11131cddad08c = L.popup({
+  "maxWidth": 450,
+});
+
+        
+            
+                var html_5bbbd2b0fc6e68fd226c3ddc2fc108df = $(`<div id="html_5bbbd2b0fc6e68fd226c3ddc2fc108df" style="width: 100.0%; height: 100.0%;">         <b>PLT Location:</b> PLT-07<br>         <b>Coordinates:</b> 31.591492, -94.780594<br><br>         <b>PLT Test Results:</b><br>                      <b>PLT-07A:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>11,560 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.06 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>22,524 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.06 in</td></tr>             </table>                          <b>PLT-07B:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>11,320 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.03 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>22,064 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.05 in</td></tr>             </table>             </div>`)[0];
+                popup_1d505b2e52f3515d6ac11131cddad08c.setContent(html_5bbbd2b0fc6e68fd226c3ddc2fc108df);
+            
+        
+
+        marker_33d995932918287db8c6531207720e48.bindPopup(popup_1d505b2e52f3515d6ac11131cddad08c)
+        ;
+
+        
+    
+    
+                marker_33d995932918287db8c6531207720e48.setIcon(icon_df5294f6703d226845e3fa9fe272dc84);
+            
+    
+            var marker_fb72b93c0ab5d3f4e12e817dbf584c64 = L.marker(
+                [31.59386296190872, -94.77508933076082],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_22fa3b53b0f916bdb0d9a632114e0f5b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cog",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_82098a2a53e4c32140cc5f6395a26663 = L.popup({
+  "maxWidth": 450,
+});
+
+        
+            
+                var html_2a78cd551fd8301386783c55a866eea8 = $(`<div id="html_2a78cd551fd8301386783c55a866eea8" style="width: 100.0%; height: 100.0%;">         <b>PLT Location:</b> PLT-08<br>         <b>Coordinates:</b> 31.593863, -94.775089<br><br>         <b>PLT Test Results:</b><br>                      <b>PLT-08A:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>12,130 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.07 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>24,056 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.06 in</td></tr>             </table>                          <b>PLT-08B:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>11,440 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.02 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>21,075 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.04 in</td></tr>             </table>             </div>`)[0];
+                popup_82098a2a53e4c32140cc5f6395a26663.setContent(html_2a78cd551fd8301386783c55a866eea8);
+            
+        
+
+        marker_fb72b93c0ab5d3f4e12e817dbf584c64.bindPopup(popup_82098a2a53e4c32140cc5f6395a26663)
+        ;
+
+        
+    
+    
+                marker_fb72b93c0ab5d3f4e12e817dbf584c64.setIcon(icon_22fa3b53b0f916bdb0d9a632114e0f5b);
+            
+    
+            var marker_ee6ec8dcf5c4f30fe077a508228c7c0a = L.marker(
+                [31.59744944469201, -94.77305816021953],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_a6c1fd905098282d5fec817ae785d41a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cog",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0e04c1a6b001b7e5927c6fc9152fd31c = L.popup({
+  "maxWidth": 450,
+});
+
+        
+            
+                var html_5f83dfeb5be72877a99230cc62361a10 = $(`<div id="html_5f83dfeb5be72877a99230cc62361a10" style="width: 100.0%; height: 100.0%;">         <b>PLT Location:</b> PLT-09<br>         <b>Coordinates:</b> 31.597449, -94.773058<br><br>         <b>PLT Test Results:</b><br>                      <b>PLT-09A:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>6,280 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>1.00 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>16,378 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>1.00 in</td></tr>             </table>                          <b>PLT-09B:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>5,490 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>1.56 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>15,296 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>1.00 in</td></tr>             </table>             </div>`)[0];
+                popup_0e04c1a6b001b7e5927c6fc9152fd31c.setContent(html_5f83dfeb5be72877a99230cc62361a10);
+            
+        
+
+        marker_ee6ec8dcf5c4f30fe077a508228c7c0a.bindPopup(popup_0e04c1a6b001b7e5927c6fc9152fd31c)
+        ;
+
+        
+    
+    
+                marker_ee6ec8dcf5c4f30fe077a508228c7c0a.setIcon(icon_a6c1fd905098282d5fec817ae785d41a);
+            
+    
+            var marker_c3f14afa042a2c630044367a86fb0240 = L.marker(
+                [31.60174982926898, -94.77319115682984],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_83b9d21f68274487719b487f6d446d79 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cog",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a37d22823c8698b13cf5f8f88b13e92a = L.popup({
+  "maxWidth": 450,
+});
+
+        
+            
+                var html_43b461aa1e1cffe815c1b72f2ccff4bd = $(`<div id="html_43b461aa1e1cffe815c1b72f2ccff4bd" style="width: 100.0%; height: 100.0%;">         <b>PLT Location:</b> PLT-10<br>         <b>Coordinates:</b> 31.601750, -94.773191<br><br>         <b>PLT Test Results:</b><br>                      <b>PLT-10A:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>10,560 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.05 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>20,303 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.04 in</td></tr>             </table>                          <b>PLT-10B:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>10,930 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.04 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>20,390 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.03 in</td></tr>             </table>             </div>`)[0];
+                popup_a37d22823c8698b13cf5f8f88b13e92a.setContent(html_43b461aa1e1cffe815c1b72f2ccff4bd);
+            
+        
+
+        marker_c3f14afa042a2c630044367a86fb0240.bindPopup(popup_a37d22823c8698b13cf5f8f88b13e92a)
+        ;
+
+        
+    
+    
+                marker_c3f14afa042a2c630044367a86fb0240.setIcon(icon_83b9d21f68274487719b487f6d446d79);
+            
+    
+            var marker_c62fc1b61dec7d8570ef778c2c4b588d = L.marker(
+                [31.59800184956981, -94.76792312444395],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_a96c6146dffa940493a74b7b5d565228 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cog",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4a930a5abdf67ac11a4ff3b3ab676004 = L.popup({
+  "maxWidth": 450,
+});
+
+        
+            
+                var html_7dec3ac9256d2f11dea54b97a8532b66 = $(`<div id="html_7dec3ac9256d2f11dea54b97a8532b66" style="width: 100.0%; height: 100.0%;">         <b>PLT Location:</b> PLT-11<br>         <b>Coordinates:</b> 31.598002, -94.767923<br><br>         <b>PLT Test Results:</b><br>                      <b>PLT-11A:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>10,540 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.04 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>21,438 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.10 in</td></tr>             </table>                          <b>PLT-11B:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>10,030 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.40 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>21,153 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.06 in</td></tr>             </table>             </div>`)[0];
+                popup_4a930a5abdf67ac11a4ff3b3ab676004.setContent(html_7dec3ac9256d2f11dea54b97a8532b66);
+            
+        
+
+        marker_c62fc1b61dec7d8570ef778c2c4b588d.bindPopup(popup_4a930a5abdf67ac11a4ff3b3ab676004)
+        ;
+
+        
+    
+    
+                marker_c62fc1b61dec7d8570ef778c2c4b588d.setIcon(icon_a96c6146dffa940493a74b7b5d565228);
+            
+    
+            var marker_73138a8a068dfcf65c5cb85c806ac150 = L.marker(
+                [31.59859346126776, -94.76349846860164],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_a03739667728c77b4c2e91358998afea = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cog",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_40e08b92f7806878fbe84ae686e2ddfa = L.popup({
+  "maxWidth": 450,
+});
+
+        
+            
+                var html_e4d0161c90f1f5a6c265654daa322dac = $(`<div id="html_e4d0161c90f1f5a6c265654daa322dac" style="width: 100.0%; height: 100.0%;">         <b>PLT Location:</b> PLT-12<br>         <b>Coordinates:</b> 31.598593, -94.763498<br><br>         <b>PLT Test Results:</b><br>                      <b>PLT-12A:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>3,000 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>1.58 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>19,212 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>1.00 in</td></tr>             </table>                          <b>PLT-12B:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>3,000 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>1.56 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>21,317 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.85 in</td></tr>             </table>             </div>`)[0];
+                popup_40e08b92f7806878fbe84ae686e2ddfa.setContent(html_e4d0161c90f1f5a6c265654daa322dac);
+            
+        
+
+        marker_73138a8a068dfcf65c5cb85c806ac150.bindPopup(popup_40e08b92f7806878fbe84ae686e2ddfa)
+        ;
+
+        
+    
+    
+                marker_73138a8a068dfcf65c5cb85c806ac150.setIcon(icon_a03739667728c77b4c2e91358998afea);
+            
+    
+            var marker_634c72cfbd988d412072dffb4a41c035 = L.marker(
+                [31.59547550522658, -94.76177588132163],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_c8cabea5a3fa0f587747d4795e72673a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cog",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2fdf555a991323083bb25889d461cea2 = L.popup({
+  "maxWidth": 450,
+});
+
+        
+            
+                var html_65810fa8176bd92547d28c9854e591b9 = $(`<div id="html_65810fa8176bd92547d28c9854e591b9" style="width: 100.0%; height: 100.0%;">         <b>PLT Location:</b> PLT-13<br>         <b>Coordinates:</b> 31.595476, -94.761776<br><br>         <b>PLT Test Results:</b><br>                      <b>PLT-13A:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>11,450 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.03 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>20,317 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.02 in</td></tr>             </table>                          <b>PLT-13B:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>11,550 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.05 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>20,961 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.03 in</td></tr>             </table>             </div>`)[0];
+                popup_2fdf555a991323083bb25889d461cea2.setContent(html_65810fa8176bd92547d28c9854e591b9);
+            
+        
+
+        marker_634c72cfbd988d412072dffb4a41c035.bindPopup(popup_2fdf555a991323083bb25889d461cea2)
+        ;
+
+        
+    
+    
+                marker_634c72cfbd988d412072dffb4a41c035.setIcon(icon_c8cabea5a3fa0f587747d4795e72673a);
+            
+    
+            var marker_2c1c674c413603f76fc6af30dd9c91d9 = L.marker(
+                [31.59094576949061, -94.76356666923436],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_5b34b3e01bdc73eaeee5854ff6cf8659 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cog",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e150527688a48314483e5c64c406e314 = L.popup({
+  "maxWidth": 450,
+});
+
+        
+            
+                var html_4fcc280a072a759562d845787a1889a9 = $(`<div id="html_4fcc280a072a759562d845787a1889a9" style="width: 100.0%; height: 100.0%;">         <b>PLT Location:</b> PLT-14<br>         <b>Coordinates:</b> 31.590946, -94.763567<br><br>         <b>PLT Test Results:</b><br>                      <b>PLT-14A:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>10,290 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.02 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>22,514 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.03 in</td></tr>             </table>                          <b>PLT-14B:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>10,280 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.02 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>20,174 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.04 in</td></tr>             </table>             </div>`)[0];
+                popup_e150527688a48314483e5c64c406e314.setContent(html_4fcc280a072a759562d845787a1889a9);
+            
+        
+
+        marker_2c1c674c413603f76fc6af30dd9c91d9.bindPopup(popup_e150527688a48314483e5c64c406e314)
+        ;
+
+        
+    
+    
+                marker_2c1c674c413603f76fc6af30dd9c91d9.setIcon(icon_5b34b3e01bdc73eaeee5854ff6cf8659);
+            
+    
+            var marker_c7311572f6796d62a82a79d9356a088c = L.marker(
+                [31.58667811764524, -94.76896769167821],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_ddf1764a6e2e30cf2ee408019f687a24 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cog",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5b5c946b98bee4a7bc6955c7b92323fb = L.popup({
+  "maxWidth": 450,
+});
+
+        
+            
+                var html_6d902adae0b98972a180228eafb59087 = $(`<div id="html_6d902adae0b98972a180228eafb59087" style="width: 100.0%; height: 100.0%;">         <b>PLT Location:</b> PLT-15<br>         <b>Coordinates:</b> 31.586678, -94.768968<br><br>         <b>PLT Test Results:</b><br>                      <b>PLT-15A:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>3,620 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>1.69 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>19,834 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>1.00 in</td></tr>             </table>                          <b>PLT-15B:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>8,770 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>1.00 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>14,064 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>1.00 in</td></tr>             </table>             </div>`)[0];
+                popup_5b5c946b98bee4a7bc6955c7b92323fb.setContent(html_6d902adae0b98972a180228eafb59087);
+            
+        
+
+        marker_c7311572f6796d62a82a79d9356a088c.bindPopup(popup_5b5c946b98bee4a7bc6955c7b92323fb)
+        ;
+
+        
+    
+    
+                marker_c7311572f6796d62a82a79d9356a088c.setIcon(icon_ddf1764a6e2e30cf2ee408019f687a24);
+            
+    
+            var marker_98f331929219edd3bcfc4cdf4731508b = L.marker(
+                [31.58642446738988, -94.76175068730358],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_fb8add5e4e5a3c2db2e18e34ff09baee = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cog",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0174c352a49bd1646fdaec9b8dadb128 = L.popup({
+  "maxWidth": 450,
+});
+
+        
+            
+                var html_1dd2cda9f1dbf77941902b0a43b6c0a9 = $(`<div id="html_1dd2cda9f1dbf77941902b0a43b6c0a9" style="width: 100.0%; height: 100.0%;">         <b>PLT Location:</b> PLT-16<br>         <b>Coordinates:</b> 31.586424, -94.761751<br><br>         <b>PLT Test Results:</b><br>                      <b>PLT-16A:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>11,340 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.02 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>20,019 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.03 in</td></tr>             </table>                          <b>PLT-16B:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>10,900 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.01 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>20,116 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.01 in</td></tr>             </table>             </div>`)[0];
+                popup_0174c352a49bd1646fdaec9b8dadb128.setContent(html_1dd2cda9f1dbf77941902b0a43b6c0a9);
+            
+        
+
+        marker_98f331929219edd3bcfc4cdf4731508b.bindPopup(popup_0174c352a49bd1646fdaec9b8dadb128)
+        ;
+
+        
+    
+    
+                marker_98f331929219edd3bcfc4cdf4731508b.setIcon(icon_fb8add5e4e5a3c2db2e18e34ff09baee);
+            
+    
+            var marker_c642d7d95b8a77b099f1b02dc308d308 = L.marker(
+                [31.58892773389217, -94.75636336917681],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_201fc34a317a4647e14131b1fd39fa42 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cog",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8f61b690b91f84a46259f8930fd188e1 = L.popup({
+  "maxWidth": 450,
+});
+
+        
+            
+                var html_e1a1a0aa0d328854a713ce434191ca11 = $(`<div id="html_e1a1a0aa0d328854a713ce434191ca11" style="width: 100.0%; height: 100.0%;">         <b>PLT Location:</b> PLT-17<br>         <b>Coordinates:</b> 31.588928, -94.756363<br><br>         <b>PLT Test Results:</b><br>                      <b>PLT-17A:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>5,940 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>1.00 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>22,355 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.13 in</td></tr>             </table>                          <b>PLT-17B:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>10,080 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.09 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>21,850 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.12 in</td></tr>             </table>             </div>`)[0];
+                popup_8f61b690b91f84a46259f8930fd188e1.setContent(html_e1a1a0aa0d328854a713ce434191ca11);
+            
+        
+
+        marker_c642d7d95b8a77b099f1b02dc308d308.bindPopup(popup_8f61b690b91f84a46259f8930fd188e1)
+        ;
+
+        
+    
+    
+                marker_c642d7d95b8a77b099f1b02dc308d308.setIcon(icon_201fc34a317a4647e14131b1fd39fa42);
+            
+    
+            var marker_c0bb739d319955d17180976b1da81286 = L.marker(
+                [31.5970924140549, -94.752010154151],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_9967396bf016abf7e4623d813aa4a17a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cog",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_45bf12d3276a0106f79c0ac82aebacff = L.popup({
+  "maxWidth": 450,
+});
+
+        
+            
+                var html_b95a44efe07093bf96b6ee824f6406f7 = $(`<div id="html_b95a44efe07093bf96b6ee824f6406f7" style="width: 100.0%; height: 100.0%;">         <b>PLT Location:</b> PLT-18<br>         <b>Coordinates:</b> 31.597092, -94.752010<br><br>         <b>PLT Test Results:</b><br>                      <b>PLT-18A:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>11,820 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.12 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>21,139 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.04 in</td></tr>             </table>                          <b>PLT-18B:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>10,960 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.10 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>21,199 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.04 in</td></tr>             </table>             </div>`)[0];
+                popup_45bf12d3276a0106f79c0ac82aebacff.setContent(html_b95a44efe07093bf96b6ee824f6406f7);
+            
+        
+
+        marker_c0bb739d319955d17180976b1da81286.bindPopup(popup_45bf12d3276a0106f79c0ac82aebacff)
+        ;
+
+        
+    
+    
+                marker_c0bb739d319955d17180976b1da81286.setIcon(icon_9967396bf016abf7e4623d813aa4a17a);
+            
+    
+            var marker_d0de3a37756ed1b83763491d1b4248c1 = L.marker(
+                [31.60448216922869, -94.75381192397546],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_0570f224048c89e2a0fc556b3707692c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cog",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_85a386fede733865684c5be65b8f4404 = L.popup({
+  "maxWidth": 450,
+});
+
+        
+            
+                var html_e9b4cdf6594e2ee10c82dd42026d7ff1 = $(`<div id="html_e9b4cdf6594e2ee10c82dd42026d7ff1" style="width: 100.0%; height: 100.0%;">         <b>PLT Location:</b> PLT-19<br>         <b>Coordinates:</b> 31.604482, -94.753812<br><br>         <b>PLT Test Results:</b><br>                      <b>PLT-19A:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>10,120 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>1.00 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>20,802 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.10 in</td></tr>             </table>                          <b>PLT-19B:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>10,780 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>1.00 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>21,226 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.09 in</td></tr>             </table>             </div>`)[0];
+                popup_85a386fede733865684c5be65b8f4404.setContent(html_e9b4cdf6594e2ee10c82dd42026d7ff1);
+            
+        
+
+        marker_d0de3a37756ed1b83763491d1b4248c1.bindPopup(popup_85a386fede733865684c5be65b8f4404)
+        ;
+
+        
+    
+    
+                marker_d0de3a37756ed1b83763491d1b4248c1.setIcon(icon_0570f224048c89e2a0fc556b3707692c);
+            
+    
+            var marker_169041b8621ab1cf8a080638b7794b05 = L.marker(
+                [31.60798539251519, -94.75024915788437],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_51cb2275022448bcba7b3abfab2f0d37 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cog",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5ef552405e77e046b94cdd79a3e52780 = L.popup({
+  "maxWidth": 450,
+});
+
+        
+            
+                var html_24a7cb1bfe4ed3abc3b9a98ce55c0916 = $(`<div id="html_24a7cb1bfe4ed3abc3b9a98ce55c0916" style="width: 100.0%; height: 100.0%;">         <b>PLT Location:</b> PLT-20<br>         <b>Coordinates:</b> 31.607985, -94.750249<br><br>         <b>PLT Test Results:</b><br>                      <b>PLT-20A:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>12,960 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.44 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>21,704 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.07 in</td></tr>             </table>                          <b>PLT-20B:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>13,010 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.41 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>22,081 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.05 in</td></tr>             </table>             </div>`)[0];
+                popup_5ef552405e77e046b94cdd79a3e52780.setContent(html_24a7cb1bfe4ed3abc3b9a98ce55c0916);
+            
+        
+
+        marker_169041b8621ab1cf8a080638b7794b05.bindPopup(popup_5ef552405e77e046b94cdd79a3e52780)
+        ;
+
+        
+    
+    
+                marker_169041b8621ab1cf8a080638b7794b05.setIcon(icon_51cb2275022448bcba7b3abfab2f0d37);
+            
+    
+            var marker_34b42e6a8b2be13b1c8a13571aa7dc2e = L.marker(
+                [31.60705048767039, -94.74331081155962],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_5f5460f461ae4977969f8516f6182b5e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cog",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c4d1c9a3263777ac29f068c7bb4c894a = L.popup({
+  "maxWidth": 450,
+});
+
+        
+            
+                var html_64a6cd7a12f3103d05c00ff456f96fcf = $(`<div id="html_64a6cd7a12f3103d05c00ff456f96fcf" style="width: 100.0%; height: 100.0%;">         <b>PLT Location:</b> PLT-21<br>         <b>Coordinates:</b> 31.607050, -94.743311<br><br>         <b>PLT Test Results:</b><br>                      <b>PLT-21A:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>11,800 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>1.00 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>21,445 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.06 in</td></tr>             </table>                          <b>PLT-21B:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>14,552 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.25 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>21,500 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.04 in</td></tr>             </table>             </div>`)[0];
+                popup_c4d1c9a3263777ac29f068c7bb4c894a.setContent(html_64a6cd7a12f3103d05c00ff456f96fcf);
+            
+        
+
+        marker_34b42e6a8b2be13b1c8a13571aa7dc2e.bindPopup(popup_c4d1c9a3263777ac29f068c7bb4c894a)
+        ;
+
+        
+    
+    
+                marker_34b42e6a8b2be13b1c8a13571aa7dc2e.setIcon(icon_5f5460f461ae4977969f8516f6182b5e);
+            
+    
+            var marker_918c0b3f92e82745a8c5aa0e0d0c744e = L.marker(
+                [31.60045019104778, -94.7429292917841],
+                {
+}
+            ).addTo(map_5303ec4476091738f0440555d0130d34);
+        
+    
+            var icon_220dfd59619620b04c22ebc63bbedb7c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "cog",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9345c99f161ae8504b28e09eba3920eb = L.popup({
+  "maxWidth": 450,
+});
+
+        
+            
+                var html_123afc4f4a9938c1798dd7d1cbe135b7 = $(`<div id="html_123afc4f4a9938c1798dd7d1cbe135b7" style="width: 100.0%; height: 100.0%;">         <b>PLT Location:</b> PLT-22<br>         <b>Coordinates:</b> 31.600450, -94.742929<br><br>         <b>PLT Test Results:</b><br>                      <b>PLT-22A:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>13,310 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.08 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>20,767 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.09 in</td></tr>             </table>                          <b>PLT-22B:</b><br>             <table style='font-size:11px; border-collapse:collapse; margin:5px 0;'>             <tr style='background:#f0f0f0;'><th style='padding:2px; border:1px solid #ccc;'>Parameter</th><th style='padding:2px; border:1px solid #ccc;'>Value</th></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Load</td><td style='padding:2px; border:1px solid #ccc;'>5,100 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>1.48 in</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>21,328 lb</td></tr>             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>0.23 in</td></tr>             </table>             </div>`)[0];
+                popup_9345c99f161ae8504b28e09eba3920eb.setContent(html_123afc4f4a9938c1798dd7d1cbe135b7);
+            
+        
+
+        marker_918c0b3f92e82745a8c5aa0e0d0c744e.bindPopup(popup_9345c99f161ae8504b28e09eba3920eb)
+        ;
+
+        
+    
+    
+                marker_918c0b3f92e82745a8c5aa0e0d0c744e.setIcon(icon_220dfd59619620b04c22ebc63bbedb7c);
+            
+</script>
+</html>
