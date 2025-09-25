@@ -1,9 +1,12 @@
 import pandas as pd
 import folium
+import numpy as np
+import math
 
 # Load the data
 coords_df = pd.read_excel("placemark_coordinates (32).xlsx")      # Boring coordinates
 plt_df = pd.read_excel("placemark_coordinates (32).xlsx", sheet_name="PLT_Points")  # PLT coordinates
+tp_df = pd.read_excel("placemark_coordinates (32).xlsx", sheet_name="TP_Points")    # Test pit coordinates
 logs_df = pd.read_csv("borings.csv")       # Your boring log data
 plt_data_df = pd.read_excel("Banita Solar PLT Master Sheet.xlsm")  # PLT test data
 
@@ -125,6 +128,147 @@ for _, plt_row in plt_clean.iterrows():
         popup=folium.Popup(popup_text, max_width=450),
         icon=folium.Icon(color="green", icon="cog")
     ).add_to(m)
+
+# Clean and process test pit data
+tp_clean = tp_df.dropna(subset=['WGS 84', 'Unnamed: 2'])
+tp_clean = tp_clean[tp_clean['WGS 84'] != 'Latitude']
+
+# Add test pit markers
+for _, tp_row in tp_clean.iterrows():
+    tp_id = tp_row['Test Pit No.']
+    lat = tp_row["WGS 84"]
+    lon = tp_row["Unnamed: 2"]
+    
+    popup_text = f"""
+    <b>Test Pit:</b> {tp_id}<br>
+    <b>Coordinates:</b> {lat:.6f}, {lon:.6f}<br>
+    <b>Type:</b> Test Pit Investigation
+    """
+    
+    folium.Marker(
+        location=[lat, lon],
+        popup=folium.Popup(popup_text, max_width=300),
+        icon=folium.Icon(color="orange", icon="triangle-top")
+    ).add_to(m)
+
+# Function to calculate distance between two points using Haversine formula
+def calculate_distance_feet(lat1, lon1, lat2, lon2):
+    """Calculate distance between two points in feet using Haversine formula"""
+    # Convert latitude and longitude from degrees to radians
+    lat1, lon1, lat2, lon2 = map(math.radians, [lat1, lon1, lat2, lon2])
+    
+    # Haversine formula
+    dlat = lat2 - lat1
+    dlon = lon2 - lon1
+    a = math.sin(dlat/2)**2 + math.cos(lat1) * math.cos(lat2) * math.sin(dlon/2)**2
+    c = 2 * math.asin(math.sqrt(a))
+    
+    # Radius of earth in meters
+    r = 6371000
+    distance_meters = c * r
+    distance_feet = distance_meters * 3.28084  # Convert meters to feet
+    return distance_feet
+
+# Proximity Analysis: Find PLTs within 100 feet of borings or test pits
+print("\n🔍 PROXIMITY ANALYSIS RESULTS:")
+print("=" * 50)
+
+plt_proximity_results = []
+
+for _, plt_row in plt_clean.iterrows():
+    plt_id = plt_row['Pile ID']
+    plt_lat = plt_row["WGS 84"]
+    plt_lon = plt_row["Unnamed: 2"]
+    
+    nearby_borings = []
+    nearby_test_pits = []
+    
+    # Check distance to all borings
+    for boring_id in df['Boring No.'].unique():
+        boring_data = df[df['Boring No.'] == boring_id].iloc[0]
+        boring_lat = boring_data["WGS 84"]
+        boring_lon = boring_data["Unnamed: 2"]
+        
+        distance = calculate_distance_feet(plt_lat, plt_lon, boring_lat, boring_lon)
+        if distance <= 100:
+            nearby_borings.append((boring_id, distance))
+    
+    # Check distance to all test pits
+    for _, tp_row in tp_clean.iterrows():
+        tp_id = tp_row['Test Pit No.']
+        tp_lat = tp_row["WGS 84"]
+        tp_lon = tp_row["Unnamed: 2"]
+        
+        distance = calculate_distance_feet(plt_lat, plt_lon, tp_lat, tp_lon)
+        if distance <= 100:
+            nearby_test_pits.append((tp_id, distance))
+    
+    # Store results
+    plt_proximity_results.append({
+        'PLT_ID': plt_id,
+        'Nearby_Borings': nearby_borings,st
+
+# Print summary results
+covered_plts = [r for r in plt_proximity_results if r['Has_Nearby_Investigation']]
+uncovered_plts = [r for r in plt_proximity_results if not r['Has_Nearby_Investigation']]
+
+print(f"📊 SUMMARY:")
+print(f"   Total PLTs analyzed: {len(plt_proximity_results)}")
+print(f"   PLTs with nearby investigations (≤100 ft): {len(covered_plts)}")
+print(f"   PLTs without nearby investigations: {len(uncovered_plts)}")
+
+print(f"\n✅ PLTs WITH NEARBY INVESTIGATIONS ({len(covered_plts)}):")
+for result in covered_plts:
+    print(f"   {result['PLT_ID']}:")
+    if result['Nearby_Borings']:
+        for boring_id, dist in result['Nearby_Borings']:
+            print(f"      - Boring {boring_id}: {dist:.1f} ft")
+    if result['Nearby_Test_Pits']:
+        for tp_id, dist in result['Nearby_Test_Pits']:
+            print(f"      - Test Pit {tp_id}: {dist:.1f} ft")
+
+if uncovered_plts:
+    print(f"\n❌ PLTs WITHOUT NEARBY INVESTIGATIONS ({len(uncovered_plts)}):")
+    for result in uncovered_plts:
+        print(f"   {result['PLT_ID']}")
+
+# Add proximity lines to the map for visualization
+print(f"\n🗺️  Adding proximity visualization to map...")
+
+# Add lines connecting PLTs to nearby investigations
+for result in plt_proximity_results:
+    if result['Has_Nearby_Investigation']:
+        plt_row = plt_clean[plt_clean['Pile ID'] == result['PLT_ID']].iloc[0]
+        plt_lat = plt_row["WGS 84"]
+        plt_lon = plt_row["Unnamed: 2"]
+        
+        # Draw lines to nearby borings
+        for boring_id, distance in result['Nearby_Borings']:
+            boring_data = df[df['Boring No.'] == boring_id].iloc[0]
+            boring_lat = boring_data["WGS 84"]
+            boring_lon = boring_data["Unnamed: 2"]
+            
+            folium.PolyLine(
+                locations=[[plt_lat, plt_lon], [boring_lat, boring_lon]],
+                color='blue',
+                weight=2,
+                opacity=0.6,
+                popup=f"PLT {result['PLT_ID']} ↔ Boring {boring_id}: {distance:.1f} ft"
+            ).add_to(m)
+        
+        # Draw lines to nearby test pits
+        for tp_id, distance in result['Nearby_Test_Pits']:
+            tp_row = tp_clean[tp_clean['Test Pit No.'] == tp_id].iloc[0]
+            tp_lat = tp_row["WGS 84"]
+            tp_lon = tp_row["Unnamed: 2"]
+            
+            folium.PolyLine(
+                locations=[[plt_lat, plt_lon], [tp_lat, tp_lon]],
+                color='orange',
+                weight=2,
+                opacity=0.6,
+                popup=f"PLT {result['PLT_ID']} ↔ Test Pit {tp_id}: {distance:.1f} ft"
+            ).add_to(m)
 
 # Save and view the map
 m.save("boring_map.html")
