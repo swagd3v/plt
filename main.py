@@ -93,6 +93,16 @@ for _, plt_row in plt_clean.iterrows():
             max_vertical_displacement = test_data.get(' Max. Vertical Displacement (in)', 'N/A')  # Note the space
             max_compression_load = test_data.get('Max. Compression Load (lb)', 'N/A')
             max_compression_displacement = test_data.get('Max. Compression Displacement (in.)', 'N/A')
+            # Lateral load data - using column positions based on Excel structure
+            # Gauge 1: columns I-K (positions 8-10), Gauge 2: columns L-N (positions 11-13)
+            try:
+                max_lateral_load_g1 = test_data.iloc[8] if len(test_data) > 8 else 'N/A'  # Column I
+                max_lateral_displacement_g1 = test_data.iloc[9] if len(test_data) > 9 else 'N/A'  # Column J
+                max_lateral_load_g2 = test_data.iloc[11] if len(test_data) > 11 else 'N/A'  # Column L  
+                max_lateral_displacement_g2 = test_data.iloc[12] if len(test_data) > 12 else 'N/A'  # Column M
+            except (IndexError, KeyError):
+                max_lateral_load_g1 = max_lateral_displacement_g1 = 'N/A'
+                max_lateral_load_g2 = max_lateral_displacement_g2 = 'N/A'
             
             # Format the values
             if pd.notna(max_vertical_load) and max_vertical_load != 'N/A':
@@ -103,6 +113,30 @@ for _, plt_row in plt_clean.iterrows():
                 max_compression_load = f"{float(max_compression_load):,.0f} lb"
             if pd.notna(max_compression_displacement) and max_compression_displacement != 'N/A':
                 max_compression_displacement = f"{float(max_compression_displacement):.2f} in"
+            # Format lateral load values with proper error handling
+            try:
+                if max_lateral_load_g1 != 'N/A' and str(max_lateral_load_g1) != 'nan' and max_lateral_load_g1 is not None:
+                    max_lateral_load_g1 = f"{float(max_lateral_load_g1):,.0f} lb"
+            except (ValueError, TypeError):
+                max_lateral_load_g1 = 'N/A'
+                
+            try:
+                if max_lateral_displacement_g1 != 'N/A' and str(max_lateral_displacement_g1) != 'nan' and max_lateral_displacement_g1 is not None:
+                    max_lateral_displacement_g1 = f"{float(max_lateral_displacement_g1):.2f} in"
+            except (ValueError, TypeError):
+                max_lateral_displacement_g1 = 'N/A'
+                
+            try:
+                if max_lateral_load_g2 != 'N/A' and str(max_lateral_load_g2) != 'nan' and max_lateral_load_g2 is not None:
+                    max_lateral_load_g2 = f"{float(max_lateral_load_g2):,.0f} lb"
+            except (ValueError, TypeError):
+                max_lateral_load_g2 = 'N/A'
+                
+            try:
+                if max_lateral_displacement_g2 != 'N/A' and str(max_lateral_displacement_g2) != 'nan' and max_lateral_displacement_g2 is not None:
+                    max_lateral_displacement_g2 = f"{float(max_lateral_displacement_g2):.2f} in"
+            except (ValueError, TypeError):
+                max_lateral_displacement_g2 = 'N/A'
             
             popup_text += f"""
             <b>{test_id}:</b><br>
@@ -112,6 +146,10 @@ for _, plt_row in plt_clean.iterrows():
             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Vertical Displacement</td><td style='padding:2px; border:1px solid #ccc;'>{max_vertical_displacement}</td></tr>
             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Load</td><td style='padding:2px; border:1px solid #ccc;'>{max_compression_load}</td></tr>
             <tr><td style='padding:2px; border:1px solid #ccc;'>Max Compression Displacement</td><td style='padding:2px; border:1px solid #ccc;'>{max_compression_displacement}</td></tr>
+            <tr><td style='padding:2px; border:1px solid #ccc;'>Max Lateral Load G1 (4" above grade)</td><td style='padding:2px; border:1px solid #ccc;'>{max_lateral_load_g1}</td></tr>
+            <tr><td style='padding:2px; border:1px solid #ccc;'>Max Lateral Displacement G1 (4" above grade)</td><td style='padding:2px; border:1px solid #ccc;'>{max_lateral_displacement_g1}</td></tr>
+            <tr><td style='padding:2px; border:1px solid #ccc;'>Max Lateral Load G2 (4' above grade)</td><td style='padding:2px; border:1px solid #ccc;'>{max_lateral_load_g2}</td></tr>
+            <tr><td style='padding:2px; border:1px solid #ccc;'>Max Lateral Displacement G2 (4' above grade)</td><td style='padding:2px; border:1px solid #ccc;'>{max_lateral_displacement_g2}</td></tr>
             </table>
             """
     else:
@@ -206,7 +244,10 @@ for _, plt_row in plt_clean.iterrows():
     # Store results
     plt_proximity_results.append({
         'PLT_ID': plt_id,
-        'Nearby_Borings': nearby_borings,st
+        'Nearby_Borings': nearby_borings,
+        'Nearby_Test_Pits': nearby_test_pits,
+        'Has_Nearby_Investigation': len(nearby_borings) > 0 or len(nearby_test_pits) > 0
+    })
 
 # Print summary results
 covered_plts = [r for r in plt_proximity_results if r['Has_Nearby_Investigation']]
